@@ -133,3 +133,5 @@ pluto-ai/
 ## License
 
 MIT
+
+https://docs.google.com/document/d/19BnEgByiIroutMUesIan2URdubTlufJ3RlMBOy3OUuY/edit?usp=sharing
